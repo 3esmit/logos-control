@@ -1,0 +1,24 @@
+{
+  "name": "logos_control_ui",
+  "display_name": "Logos Control",
+  "author": "Ricardo Guilherme Schmidt",
+  "version": "0.1.0",
+  "type": "ui_qml",
+  "interface": "universal",
+  "category": "operations",
+  "description": "Separate control surface for LEZ, Delivery, and Storage modules",
+  "main": "logos_control_ui_plugin",
+  "view": "qml/Main.qml",
+  "dependencies": ["lez_core", "delivery_module", "storage_module"],
+  "codegen": { "rep": "src/LogosControlBackend.rep" },
+  "nix": {
+    "packages": { "build": [], "runtime": [] },
+    "external_libraries": [],
+    "cmake": {
+      "find_packages": [],
+      "extra_sources": [],
+      "extra_include_dirs": [],
+      "extra_link_libraries": []
+    }
+  }
+}

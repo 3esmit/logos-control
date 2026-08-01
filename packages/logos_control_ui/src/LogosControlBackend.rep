@@ -1,0 +1,11 @@
+class LogosControlBackend
+{
+    SLOT(QString refresh())
+    SLOT(QString startDelivery(QString configJson))
+    SLOT(QString stopDelivery())
+    SLOT(QString startStorage(QString configJson))
+    SLOT(QString stopStorage())
+    PROP(QString lezStatus="state=unavailable" READONLY)
+    PROP(QString deliveryStatus="state=unavailable" READONLY)
+    PROP(QString storageStatus="state=unavailable" READONLY)
+}

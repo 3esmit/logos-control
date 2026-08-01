@@ -1,0 +1,8 @@
+result
+result-*
+build
+build-*
+generated_code
+.cache
+.3esmit/
+.DS_Store
