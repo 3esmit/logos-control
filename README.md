@@ -15,8 +15,17 @@ credentials, or configure an application room.
 
 ## Use
 
-Install `logos_control_ui` with compatible `lez_core`, `delivery_module`, and
-`storage_module` LGX packages. Open **Logos Control** from Basecamp.
+Add the 3esmit release catalog to Basecamp's package manager, then install
+`logos_control_ui` with its catalog-resolved `lez_core`, `delivery_module`, and
+`storage_module` dependencies. The catalog is:
+
+```text
+https://raw.githubusercontent.com/3esmit/logos-3esmit-release/main/logos-repo.json
+```
+
+Open **Logos Control** from Basecamp after installation. The catalog points to
+the source-owned releases from the 3esmit forks; this repository does not ship
+copies of those dependencies.
 
 The controller accepts a JSON object only when a node is uninitialized. The
 node module keeps its initialized configuration; subsequent starts do not need
